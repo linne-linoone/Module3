@@ -1,0 +1,438 @@
+Using pre-set license
+Built from '2020.3/release' branch; Version is '2020.3.2f1 (8fd9074bf66c) revision 9427207'; Using compiler version '192528614'; Build Type 'Release'
+OS: 'Windows 10 Home; OS build 26100.6899; Version 2009; 64bit' Language: 'en' Physical Memory: 16068 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+
+ COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2020.3.2f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+C:/Users/selin/Documents/Coding Minds/Module-3-V.4-main
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+59223
+Successfully changed project path to: C:/Users/selin/Documents/Coding Minds/Module-3-V.4-main
+C:/Users/selin/Documents/Coding Minds/Module-3-V.4-main
+Using Asset Import Pipeline V2.
+Refreshing native plugins compatible for Editor in 21.70 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2020.3.2f1 (8fd9074bf66c)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2020.3.2f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/selin/Documents/Coding Minds/Module-3-V.4-main/Assets
+GfxDevice: creating device client; threaded=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) Iris(R) Xe Graphics (ID=0x46a6)
+    Vendor:   
+    VRAM:     8034 MB
+    Driver:   32.0.101.6881
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2020.3.2f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2020.3.2f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2020.3.2f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56940
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2020.3.2f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001177 seconds.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 18.43 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.526 seconds
+Platform modules already initialized, skipping
+Registering precompiled user dll's ...
+Registered in 0.000570 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.18 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.481 seconds
+Platform modules already initialized, skipping
+========================================================================
+Worker process is ready to serve import requests
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Refreshing native plugins compatible for Editor in 0.19 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1360 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 105.9 MB.
+System memory in use after: 106.0 MB.
+
+Unloading 13 unused Assets to reduce memory usage. Loaded Objects now: 1835.
+Total: 1.308900 ms (FindLiveObjects: 0.111000 ms CreateObjectMapping: 0.024400 ms MarkObjects: 1.100700 ms  DeleteObjects: 0.071600 ms)
+
+========================================================================
+Received Import Request.
+  path: Assets/Scenes/Final_Example.unity
+  artifactKey: Guid(d08769325619b514cb2666f2b8b3ae0c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Final_Example.unity using Guid(d08769325619b514cb2666f2b8b3ae0c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '61c2efce0fe8a2d59219e3a03ec54d15') in 0.037414 seconds
+  Import took 0.040945 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000423 seconds.
+  path: Assets/Scenes/Final_Project.unity
+  artifactKey: Guid(f9b2991da5284a94aa3872f55a82c0b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Final_Project.unity using Guid(f9b2991da5284a94aa3872f55a82c0b4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ad23d01bac6fb0ce3cad81c6c1b7066f') in 0.021240 seconds
+  Import took 0.024657 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 343.205985 seconds.
+  path: Assets/Scenes/Mini_Example.unity
+  artifactKey: Guid(5d666f416fdf2ca468729b0a532e2f0c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Mini_Example.unity using Guid(5d666f416fdf2ca468729b0a532e2f0c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bac3e5bb0888f0ee4ccd2fe17091cedd') in 0.027400 seconds
+  Import took 0.031976 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 17.622275 seconds.
+  path: Assets/New Terrain 1.asset
+  artifactKey: Guid(39c2785b02914f648874cd2f53689910) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Terrain 1.asset using Guid(39c2785b02914f648874cd2f53689910) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '58d0f93e7faaa3cc533112712de71f22') in 0.390303 seconds
+  Import took 0.395440 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000284 seconds.
+  path: Assets/NewLayer 1.terrainlayer
+  artifactKey: Guid(817ed230a411d734886e823d3c38d600) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/NewLayer 1.terrainlayer using Guid(817ed230a411d734886e823d3c38d600) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cd3ef59d0a5b1cd19b4288588c0de5c3') in 0.095521 seconds
+  Import took 0.100120 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000587 seconds.
+  path: Assets/New Terrain 1.asset
+  artifactKey: Guid(39c2785b02914f648874cd2f53689910) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/New Terrain 1.asset using Guid(39c2785b02914f648874cd2f53689910) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '58d0f93e7faaa3cc533112712de71f22') in 0.054838 seconds
+  Import took 0.057277 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000427 seconds.
+  path: Assets/NewLayer 1.terrainlayer
+  artifactKey: Guid(817ed230a411d734886e823d3c38d600) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/NewLayer 1.terrainlayer using Guid(817ed230a411d734886e823d3c38d600) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cd3ef59d0a5b1cd19b4288588c0de5c3') in 0.025228 seconds
+  Import took 0.027967 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000539 seconds.
+  path: Assets/NewLayer 3.terrainlayer
+  artifactKey: Guid(e90990ef0c0c2b349bc2fd0bcb82d619) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/NewLayer 3.terrainlayer using Guid(e90990ef0c0c2b349bc2fd0bcb82d619) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c158b372db7c23af9e9d8ea472f5215d') in 0.066950 seconds
+  Import took 0.070565 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000472 seconds.
+  path: Assets/NewLayer.terrainlayer
+  artifactKey: Guid(1f372ebba615fb544a0bf207d7e088a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/NewLayer.terrainlayer using Guid(1f372ebba615fb544a0bf207d7e088a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '894bbe3f3f18acc27bf155755456cea0') in 0.050778 seconds
+  Import took 0.053526 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000363 seconds.
+  path: Assets/NewLayer 2.terrainlayer
+  artifactKey: Guid(54ffd9e45eb39a54d8a0aa84441e6fbe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/NewLayer 2.terrainlayer using Guid(54ffd9e45eb39a54d8a0aa84441e6fbe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ef344b42898e5e19098c90ed14dcee5d') in 0.074601 seconds
+  Import took 0.078715 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.002919 seconds.
+  path: Assets/NewLayer 2.terrainlayer
+  artifactKey: Guid(54ffd9e45eb39a54d8a0aa84441e6fbe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/NewLayer 2.terrainlayer using Guid(54ffd9e45eb39a54d8a0aa84441e6fbe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ef344b42898e5e19098c90ed14dcee5d') in 0.009850 seconds
+  Import took 0.011728 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 65.191062 seconds.
+  path: Assets/Scenes/Mini_Project.unity
+  artifactKey: Guid(04bd0e54def070b4784303be75310ca8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Mini_Project.unity using Guid(04bd0e54def070b4784303be75310ca8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '40cfa3e7298296c23a7f64fe5f0c3218') in 0.028791 seconds
+  Import took 0.032378 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000712 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.40 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.864 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.19 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1301 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 103.7 MB.
+System memory in use after: 103.8 MB.
+
+Unloading 4 unused Assets to reduce memory usage. Loaded Objects now: 1844.
+Total: 1.489500 ms (FindLiveObjects: 0.112500 ms CreateObjectMapping: 0.024900 ms MarkObjects: 1.337600 ms  DeleteObjects: 0.013700 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000974 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.40 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.914 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.31 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1301 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 103.7 MB.
+System memory in use after: 103.8 MB.
+
+Unloading 4 unused Assets to reduce memory usage. Loaded Objects now: 1847.
+Total: 2.785100 ms (FindLiveObjects: 0.159000 ms CreateObjectMapping: 0.038300 ms MarkObjects: 2.552600 ms  DeleteObjects: 0.033200 ms)
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.001025 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.24 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.451 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.19 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1301 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 103.7 MB.
+System memory in use after: 103.8 MB.
+
+Unloading 4 unused Assets to reduce memory usage. Loaded Objects now: 1850.
+Total: 2.151200 ms (FindLiveObjects: 0.352400 ms CreateObjectMapping: 0.036900 ms MarkObjects: 1.721500 ms  DeleteObjects: 0.039000 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 5620.691949 seconds.
+  path: Packages/com.unity.collab-proxy/Editor/Assets/Icons/collaborate-progress-dark.png
+  artifactKey: Guid(60706f973daf4764e81c846ce1a8e183) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.collab-proxy/Editor/Assets/Icons/collaborate-progress-dark.png using Guid(60706f973daf4764e81c846ce1a8e183) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7dba4d5f4a4186857da209f5bbcc38bf') in 0.244925 seconds
+  Import took 0.266489 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000829 seconds.
+  path: Packages/com.unity.collab-proxy/Editor/Assets/Icons/collaborate-progress-light@2x.png
+  artifactKey: Guid(ae9e7828f0813b04fbe3f839422b2289) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.collab-proxy/Editor/Assets/Icons/collaborate-progress-light@2x.png using Guid(ae9e7828f0813b04fbe3f839422b2289) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2c980eb3632b14588cf1cb799f395338') in 0.056373 seconds
+  Import took 0.060997 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000389 seconds.
+  path: Assets/Models/Grass/Grass 4.png
+  artifactKey: Guid(e79a83ecca9d8d8498cd8a9fbea1638d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/Grass/Grass 4.png using Guid(e79a83ecca9d8d8498cd8a9fbea1638d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5a01358942b018bee907892aecf0aeb9') in 0.056317 seconds
+  Import took 0.058105 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000368 seconds.
+  path: Assets/Models/Grass/Grass 1.png
+  artifactKey: Guid(b6559fab08767a844869a6c1d9f49f1e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/Grass/Grass 1.png using Guid(b6559fab08767a844869a6c1d9f49f1e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '177c0f366fb3452f6f7983c32b9f1ee0') in 0.050102 seconds
+  Import took 0.053905 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000804 seconds.
+  path: Packages/com.unity.collab-proxy/Editor/Assets/Icons/collaborate-progress-light.png
+  artifactKey: Guid(98eea3a123f8b4c468b7e43d0ff3c232) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.collab-proxy/Editor/Assets/Icons/collaborate-progress-light.png using Guid(98eea3a123f8b4c468b7e43d0ff3c232) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '36ac17bc392c65de6e141e5be99ed962') in 0.048870 seconds
+  Import took 0.052342 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000413 seconds.
+  path: Packages/com.unity.collab-proxy/Editor/Assets/Icons/collaborate-progress-dark@2x.png
+  artifactKey: Guid(116a8defb66aa304d97c1fd15f044486) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.collab-proxy/Editor/Assets/Icons/collaborate-progress-dark@2x.png using Guid(116a8defb66aa304d97c1fd15f044486) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'adf8832c8469f0a071e837199a4dafc9') in 0.050418 seconds
+  Import took 0.053033 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000667 seconds.
+  path: Assets/Models/Grass/Grass 3.png
+  artifactKey: Guid(db18f1e4d61f8cc439e35dfd023b6d3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/Grass/Grass 3.png using Guid(db18f1e4d61f8cc439e35dfd023b6d3e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ce49deb263c407fbff3d81736a02b2de') in 0.054766 seconds
+  Import took 0.056622 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.764509 seconds.
+  path: Assets/Scenes/NewBrush.brush
+  artifactKey: Guid(6286b106e3b3edb47a50430b6a946eb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/NewBrush.brush using Guid(6286b106e3b3edb47a50430b6a946eb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ed699383aa3040d36bd6984a178217a4') in 0.033300 seconds
+  Import took 0.036821 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.009610 seconds.
+  path: Assets/Scenes/NewBrush.brush
+  artifactKey: Guid(6286b106e3b3edb47a50430b6a946eb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/NewBrush.brush using Guid(6286b106e3b3edb47a50430b6a946eb0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ed699383aa3040d36bd6984a178217a4') in 0.033042 seconds
+  Import took 0.035246 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 55.541509 seconds.
+  path: Assets/Textures/Snowy Cliff Materials Pack/Textures/CliffSnow 1/Cliff Snow 1_4K_Displacement.tga
+  artifactKey: Guid(0b575703836ce0c4795a754c3b588392) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Snowy Cliff Materials Pack/Textures/CliffSnow 1/Cliff Snow 1_4K_Displacement.tga using Guid(0b575703836ce0c4795a754c3b588392) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9964fca2137970c1064c81903328a193') in 0.065166 seconds
+  Import took 0.069689 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000478 seconds.
+  path: Assets/Textures/Snowy Cliff Materials Pack/Textures/CliffSnow 1/Cliff Snow 1_4K_Gloss.tga
+  artifactKey: Guid(67393e96cd551df45810b112af8cb8af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Snowy Cliff Materials Pack/Textures/CliffSnow 1/Cliff Snow 1_4K_Gloss.tga using Guid(67393e96cd551df45810b112af8cb8af) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '398cd244b3f1e26daf5e048d2b8e1023') in 0.059937 seconds
+  Import took 0.062307 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000426 seconds.
+  path: Assets/Textures/Snowy Cliff Materials Pack/Textures/CliffSnow 1/Cliff Snow 1_4K_Metalness.tga
+  artifactKey: Guid(247285d16d53d3548998e70036f9c727) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Snowy Cliff Materials Pack/Textures/CliffSnow 1/Cliff Snow 1_4K_Metalness.tga using Guid(247285d16d53d3548998e70036f9c727) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2342a8b8978812e27ad06307641745f7') in 0.058550 seconds
+  Import took 0.062566 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000405 seconds.
+  path: Assets/Textures/Snowy Cliff Materials Pack/Textures/CliffSnow 1/Cliff Snow 1_4K_Normal.tga
+  artifactKey: Guid(1a6a10eea71d61c4b832072d26ff30f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Snowy Cliff Materials Pack/Textures/CliffSnow 1/Cliff Snow 1_4K_Normal.tga using Guid(1a6a10eea71d61c4b832072d26ff30f0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '924c9171ebef1ae8e608397227429e5a') in 0.087155 seconds
+  Import took 0.089340 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.050552 seconds.
+  path: Assets/Textures/Snowy Cliff Materials Pack/Textures/CliffSnow 1/Cliff Snow 1_4K_Roughness.tga
+  artifactKey: Guid(c9acebc5a5ff57643a122645a5dca326) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Snowy Cliff Materials Pack/Textures/CliffSnow 1/Cliff Snow 1_4K_Roughness.tga using Guid(c9acebc5a5ff57643a122645a5dca326) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b2be08ed2e637af2413eaf27f4a7cb82') in 0.061706 seconds
+  Import took 0.065403 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000580 seconds.
+  path: Assets/Textures/Snowy Cliff Materials Pack/Textures/CliffSnow 2/Cliff Snow 2_4K_AO.tga
+  artifactKey: Guid(bc79178f061b3834cbf770ff151c8f92) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Textures/Snowy Cliff Materials Pack/Textures/CliffSnow 2/Cliff Snow 2_4K_AO.tga using Guid(bc79178f061b3834cbf770ff151c8f92) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '10f88f98e08af6a2b8af42c7722fcbfe') in 0.067793 seconds
+  Import took 0.071110 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000628 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.31 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.904 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.33 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1301 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 103.8 MB.
+System memory in use after: 103.9 MB.
+
+Unloading 4 unused Assets to reduce memory usage. Loaded Objects now: 1862.
+Total: 2.571800 ms (FindLiveObjects: 0.210600 ms CreateObjectMapping: 0.040500 ms MarkObjects: 2.295900 ms  DeleteObjects: 0.022900 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 1512.330913 seconds.
+  path: Assets/Scenes/Mini_Project.unity
+  artifactKey: Guid(04bd0e54def070b4784303be75310ca8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Mini_Project.unity using Guid(04bd0e54def070b4784303be75310ca8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'da1f662ffd47b96532df6974ff353306') in 0.013224 seconds
+  Import took 0.018634 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.403623 seconds.
+  path: Assets/Scenes/Mini_Example.unity
+  artifactKey: Guid(5d666f416fdf2ca468729b0a532e2f0c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/Mini_Example.unity using Guid(5d666f416fdf2ca468729b0a532e2f0c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '59b51955681161de9dcb3064096702c5') in 0.002874 seconds
+  Import took 0.005363 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 2372.669776 seconds.
+  path: Assets/Scripts/PositionCamera.cs
+  artifactKey: Guid(162dd27bc19c45843b0505725453a8fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/PositionCamera.cs using Guid(162dd27bc19c45843b0505725453a8fb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0ff3363180def3eff0e641052851752b') in 0.055623 seconds
+  Import took 0.061067 seconds .
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.289083 seconds.
+  path: Assets/Scripts/TimedText.cs
+  artifactKey: Guid(d0d77d33c20586e438f6e757b90dfcfb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scripts/TimedText.cs using Guid(d0d77d33c20586e438f6e757b90dfcfb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '94519d6696731820ea021f1d78d7fd6f') in 0.026964 seconds
+  Import took 0.030900 seconds .
+
+========================================================================
+Received Prepare
+Registering precompiled user dll's ...
+Registered in 0.000580 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.21 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Invoked RoslynAnalysisRunner static constructor.
+RoslynAnalysisRunner will not be running.
+RoslynAnalysisRunner has terminated.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.517 seconds
+Platform modules already initialized, skipping
+Refreshing native plugins compatible for Editor in 0.20 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1301 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 103.9 MB.
+System memory in use after: 104.0 MB.
+
+Unloading 4 unused Assets to reduce memory usage. Loaded Objects now: 1865.
+Total: 1.979800 ms (FindLiveObjects: 0.154500 ms CreateObjectMapping: 0.049400 ms MarkObjects: 1.758200 ms  DeleteObjects: 0.016900 ms)
+
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
